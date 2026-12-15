@@ -1,56 +1,22 @@
-## Description
+<!-- Fill in every section. No "tested", "should work" or "no risk" without evidence. -->
 
-> Provide a concise summary of the changes introduced in this PR.
-> Explain the reason behind these changes and link to any relevant issues, tickets, or documents.
+## Why
+<!-- The problem and how this solves it. Other approaches considered, if any. -->
 
+Ticket:
 
-### What is the purpose of this PR?
-- Adds a new feature
-- Fixes an issue [Provide issue link if available]
-- List all the changes so that PR is easily reviewable 
-  
----
+## Risks
+<!-- Answer each bullet after the colon. -->
 
-## Type of change
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] Enhancement (non-breaking change)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that causes existing functionality to change) ie. changing of existing variables/return values
-- [ ] Documentation update
+- **Breaking change** (does anything already deployed stop working: app versions in the field, admin portal, monitor, other services? Yes/No, and what):
+- **Likely incident** (if this causes one next week, the most likely cause):
+- **Weakest part** (what you'd push back on if someone else wrote this diff):
+- **Irreversible** (data deletes, migrations, emails sent? How do we undo it?):
 
----
+## Tested
+<!-- Commands run and against what (local/dev/test/stage), with output or a CI/screenshot link. -->
 
-## Related issues/tickets
+## Not tested
+<!-- What wasn't tested or is assumed, and what a reviewer or the deploy should check. "None" needs a reason. -->
 
-- Closes #[issue-number]
-- Connected to [JIRA-ID or ticket link]
-
----
-
-## Checklist
-
-Ensure your PR fulfills the following requirements:
-- [ ] My code follows the existing style guidelines
-- [ ] I have performed a self-review of my code
-- [ ] My change requires a documentation update and I have updated it accordingly
-- [ ] No exposed sensitive information/ api keys 
-
----
-
-## Testing instructions
-Provide how you have tested the PR and validated the results
-
----
-
-## Screenshots/demo
-
-> If your change includes a UI update, attach screenshots or a link to a recording.
-
----
-
-## Additional notes for reviewers
-
-> Anything specific reviewers should be aware of:
-> - Particular edge cases?
-> - Areas needing extra attention?
-> - Dependencies or follow-ups?
+- [ ] No secrets, keys or personal data in the diff, PR text or logs
